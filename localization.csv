@@ -1,0 +1,11 @@
+Word Index,en,es,fr,de,it
+label_text,This is a label,Esta es una etiqueta,Ceci est une étiquette,Dies ist eine Beschriftung,Questa è un'etichetta
+button_text,This is a button,Este es un botón,Ceci est un bouton,Dies ist eine Schaltfläche,Questo è un pulsante
+menu_file,File,Archivo,Fichier,Datei,File
+menu_file_exit,Exit,Salir,Quitter,Beenden,Esci
+menu_language,Language,Idioma,Langue,Sprache,Lingua
+menu_language_english,English,Inglés,Anglais,Englisch,Inglese
+menu_language_spanish,Spanish,Español,Espagnol,Spanisch,Spagnolo
+menu_language_french,French,Francés,Français,Französisch,Francese
+menu_language_german,German,Alemán,Allemand,Deutsch,Tedesco
+menu_language_italian,Italian,Italiano,Italien,Italienisch,Italiano
